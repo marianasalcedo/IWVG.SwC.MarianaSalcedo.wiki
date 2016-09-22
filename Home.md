@@ -13,12 +13,12 @@ En la actualidad, el proyecto consta de cuatro clases:
 
 ##### Point
 * **Modificar las coordenadas**: 
-Esta mejora debe incluir los métodos necesarios para permitir modificar los valores iniciales de las coordenadas de un punto, esto con sus respectivas pruebas unitarias.
+Esta mejora debe incluir los métodos necesarios para permitir modificar los valores iniciales de las coordenadas de un punto, esto con sus respectivas pruebas unitarias.  
 **Nota**: Sólo se deben incluir los métodos, no es necesario solicitarlos por consola, ni interfaz gráfica.
 
 ##### User
 * **Agregar el calculo de la edad**:
-Se debe agregar el atributo fecha de nacimiento a la clase, y crear un método que calcule según ese valor la edad actual de la persona, esto con sus respectivas pruebas unitarias.
+Se debe agregar el atributo fecha de nacimiento a la clase, y crear un método que calcule según ese valor la edad actual de la persona, esto con sus respectivas pruebas unitarias.  
 **Nota**: No es necesario crear los set.
 
 ##### DecimalCollection
