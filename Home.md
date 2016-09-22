@@ -36,4 +36,3 @@ Crear un método que permita calcular si una fracción es impropia, esto con sus
 
 * **Calcular si una fracción es mayor que otra**:
 Crear un método que permita calcular si una fracción es mayor que otra fracción, esto con sus respectivas pruebas unitarias.  
-**Nota**: Existen dos métodos para saber si una fracción es mayor que otra, por sus denominadores o por sus decimales, para este caso **utilizar el método por el resulta en decimales**.
