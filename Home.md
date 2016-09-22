@@ -9,7 +9,7 @@ En la actualidad, el proyecto consta de cuatro clases:
 * **Fraction**, maneja fracciones matemáticas
 
 
-##Mejoras a realizar:##
+##Mejoras a realizar##
 
 ##### Point
 * **Modificar las coordenadas**: 
