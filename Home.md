@@ -22,7 +22,7 @@ Se debe agregar el atributo fecha de nacimiento a la clase, y crear un método q
 **Nota**: No es necesario crear los set.
 
 ##### DecimalCollection
-* **Calcular la producto de todos los valores de la colección**:
+* **Calcular el producto de todos los valores de la colección**:
 Se desea un método que devuelva el producto de todos los elementos de una colección, esto con sus respectivas pruebas unitarias.
 
 ##### Fraction
