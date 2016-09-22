@@ -22,8 +22,8 @@ Se debe agregar el atributo fecha de nacimiento a la clase, y crear un método q
 **Nota**: No es necesario crear los set.
 
 ##### DecimalCollection
-* **Calcular el tamaño de la colección**:
-Para realizar esta mejora es necesario agregar un método que permita calcular el tamaño que posee la lista, esto con sus respectivas pruebas unitarias.
+* **Calcular la producto de todos los valores de la colección**:
+Se desea un método que devuelva el producto de todos los elementos de una colección, esto con sus respectivas pruebas unitarias.
 
 ##### Fraction
 * **Calcular si una fracción es Propia**:
